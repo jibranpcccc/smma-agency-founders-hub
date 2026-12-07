@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/startups B2B Growth Engines",
+    "platform": "Reddit",
+    "category": "Startups",
+    "memberCount": "1,850,000+ members",
+    "description": "Using agencies to accelerate startup customer acquisition, contract negotiation, and pilot project structures.",
+    "joinUrl": "https://www.reddit.com/r/startups/",
+    "tags": [
+      "startups",
+      "b2b",
+      "growth",
+      "pilots"
+    ],
+    "id": "smma-agency-founders-hub-reddit-14",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "title": "r/freelance Independent Contractor Guild",
     "platform": "Reddit",
     "category": "Contracting",
@@ -15,7 +34,7 @@
     "id": "smma-agency-founders-hub-reddit-13",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -1024,24 +1043,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/startups B2B Growth Engines",
-    "platform": "Reddit",
-    "category": "Startups",
-    "memberCount": "1,850,000+ members",
-    "description": "Using agencies to accelerate startup customer acquisition, contract negotiation, and pilot project structures.",
-    "joinUrl": "https://www.reddit.com/r/startups/",
-    "tags": [
-      "startups",
-      "b2b",
-      "growth",
-      "pilots"
-    ],
-    "id": "smma-agency-founders-hub-reddit-14",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/consulting Professional Advisory",
