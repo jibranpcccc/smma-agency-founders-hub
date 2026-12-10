@@ -1,5 +1,24 @@
 [
   {
+    "title": "Digital Agency Owners Discord",
+    "platform": "Discord",
+    "category": "Agency Leadership",
+    "memberCount": "38,000+ members",
+    "description": "Community of 6-and-7 figure agency owners sharing media buyer hiring tests, white-label vendors, and legal contracts.",
+    "joinUrl": "https://discord.gg/agency",
+    "tags": [
+      "agency",
+      "discord",
+      "hiring",
+      "contracts"
+    ],
+    "id": "smma-agency-founders-hub-discord-17",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "title": "SMMA Founders Official Discord",
     "platform": "Discord",
     "category": "Agency Mastermind",
@@ -15,7 +34,7 @@
     "id": "smma-agency-founders-hub-discord-16",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1081,24 +1100,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Digital Agency Owners Discord",
-    "platform": "Discord",
-    "category": "Agency Leadership",
-    "memberCount": "38,000+ members",
-    "description": "Community of 6-and-7 figure agency owners sharing media buyer hiring tests, white-label vendors, and legal contracts.",
-    "joinUrl": "https://discord.gg/agency",
-    "tags": [
-      "agency",
-      "discord",
-      "hiring",
-      "contracts"
-    ],
-    "id": "smma-agency-founders-hub-discord-17",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "B2B Sales & Outreach Community Discord",
