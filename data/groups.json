@@ -1,5 +1,24 @@
 [
   {
+    "title": "B2B Sales & Outreach Community Discord",
+    "platform": "Discord",
+    "category": "Outreach Guild",
+    "memberCount": "32,000+ members",
+    "description": "Cold email scripts, LinkedIn outreach automation, personalized icebreakers, and meeting booking benchmarks.",
+    "joinUrl": "https://discord.gg/sales",
+    "tags": [
+      "sales",
+      "discord",
+      "coldemail",
+      "linkedin"
+    ],
+    "id": "smma-agency-founders-hub-discord-18",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "title": "Digital Agency Owners Discord",
     "platform": "Discord",
     "category": "Agency Leadership",
@@ -15,7 +34,7 @@
     "id": "smma-agency-founders-hub-discord-17",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -1100,24 +1119,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "B2B Sales & Outreach Community Discord",
-    "platform": "Discord",
-    "category": "Outreach Guild",
-    "memberCount": "32,000+ members",
-    "description": "Cold email scripts, LinkedIn outreach automation, personalized icebreakers, and meeting booking benchmarks.",
-    "joinUrl": "https://discord.gg/sales",
-    "tags": [
-      "sales",
-      "discord",
-      "coldemail",
-      "linkedin"
-    ],
-    "id": "smma-agency-founders-hub-discord-18",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "Business & Agency Operations Discord",
