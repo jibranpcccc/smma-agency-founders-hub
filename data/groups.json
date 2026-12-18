@@ -1,5 +1,24 @@
 [
   {
+    "title": "Business & Agency Operations Discord",
+    "platform": "Discord",
+    "category": "Strategy Hub",
+    "memberCount": "45,000+ members",
+    "description": "Full-funnel marketing strategies, creative campaign concepting, brand positioning, and conversion rate optimization.",
+    "joinUrl": "https://discord.gg/business",
+    "tags": [
+      "marketing",
+      "discord",
+      "strategy",
+      "cro"
+    ],
+    "id": "smma-agency-founders-hub-discord-19",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "title": "B2B Sales & Outreach Community Discord",
     "platform": "Discord",
     "category": "Outreach Guild",
@@ -15,7 +34,7 @@
     "id": "smma-agency-founders-hub-discord-18",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -1119,24 +1138,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Business & Agency Operations Discord",
-    "platform": "Discord",
-    "category": "Strategy Hub",
-    "memberCount": "45,000+ members",
-    "description": "Full-funnel marketing strategies, creative campaign concepting, brand positioning, and conversion rate optimization.",
-    "joinUrl": "https://discord.gg/business",
-    "tags": [
-      "marketing",
-      "discord",
-      "strategy",
-      "cro"
-    ],
-    "id": "smma-agency-founders-hub-discord-19",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "E-Commerce Media Buyers Discord",
