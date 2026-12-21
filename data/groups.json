@@ -1,5 +1,24 @@
 [
   {
+    "title": "E-Commerce Media Buyers Discord",
+    "platform": "Discord",
+    "category": "Paid Media",
+    "memberCount": "52,000+ members",
+    "description": "Managing multi-million dollar quarterly client ad spend across TikTok, Meta, Google, and YouTube.",
+    "joinUrl": "https://discord.gg/ecommerce",
+    "tags": [
+      "mediabuyers",
+      "discord",
+      "adspend",
+      "roas"
+    ],
+    "id": "smma-agency-founders-hub-discord-20",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "title": "Business & Agency Operations Discord",
     "platform": "Discord",
     "category": "Strategy Hub",
@@ -15,7 +34,7 @@
     "id": "smma-agency-founders-hub-discord-19",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -1138,24 +1157,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "E-Commerce Media Buyers Discord",
-    "platform": "Discord",
-    "category": "Paid Media",
-    "memberCount": "52,000+ members",
-    "description": "Managing multi-million dollar quarterly client ad spend across TikTok, Meta, Google, and YouTube.",
-    "joinUrl": "https://discord.gg/ecommerce",
-    "tags": [
-      "mediabuyers",
-      "discord",
-      "adspend",
-      "roas"
-    ],
-    "id": "smma-agency-founders-hub-discord-20",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "SMMA Mastermind Telegram Channel",
