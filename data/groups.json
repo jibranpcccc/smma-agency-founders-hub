@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/business Corporate Leadership",
+    "platform": "Reddit",
+    "category": "Business Enterprise",
+    "memberCount": "1,400,000+ members",
+    "description": "Enterprise organizational structures, executive hiring, consulting engagements, and corporate vendor management.",
+    "joinUrl": "https://www.reddit.com/r/business/",
+    "tags": [
+      "business",
+      "corporate",
+      "vendors",
+      "reddit"
+    ],
+    "id": "smma-agency-founders-hub-reddit-26",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "title": "B2B Lead Gen Daily Telegram Channel",
     "platform": "Telegram",
     "category": "Lead Data",
@@ -15,7 +34,7 @@
     "id": "smma-agency-founders-hub-telegram-25",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1252,24 +1271,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/business Corporate Leadership",
-    "platform": "Reddit",
-    "category": "Business Enterprise",
-    "memberCount": "1,400,000+ members",
-    "description": "Enterprise organizational structures, executive hiring, consulting engagements, and corporate vendor management.",
-    "joinUrl": "https://www.reddit.com/r/business/",
-    "tags": [
-      "business",
-      "corporate",
-      "vendors",
-      "reddit"
-    ],
-    "id": "smma-agency-founders-hub-reddit-26",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/SideProject Agency Launches",
